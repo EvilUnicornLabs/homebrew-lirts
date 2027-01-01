@@ -25,7 +25,7 @@ Licensed under the Apache License 2.0, like lirts.
 
 **What a push, a merge and a tag start:** there are no workflows here, but **a push to the default branch is what Homebrew gives people the next time they update**. To go back, revert the commit.
 
-**Run and test it yourself:** `brew install --build-from-source Formula/lirts.rb`, then `brew test lirts`.
+**Run and test it yourself:** `brew tap evilunicornlabs/lirts`, `brew install --build-from-source evilunicornlabs/lirts/lirts`, then `brew test evilunicornlabs/lirts/lirts`.
 
 **Looked after by:** Evil Unicorn.
 
